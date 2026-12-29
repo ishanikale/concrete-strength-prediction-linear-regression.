@@ -104,5 +104,3 @@ The scatter plot below shows the relationship between cement content and concret
 - `concrete_dataset_original.csv` preserves the supplied 1,030-row dataset.
 - `concrete_dataset_cleaned.csv` contains the 1,005 rows after exact duplicate removal.
 - The notebook reads the original CSV and performs duplicate removal itself, so the workflow is reproducible.
-- Confirm that you have permission to redistribute the dataset before making the repository public. Add the dataset's original source and license here if known.
-- The assignment report is not included in this public-ready package because the submitted copies contain personal student/submission identifiers. Keep those copies private or create a redacted version before publishing.
